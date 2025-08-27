@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
+// next.config.ts
+
+import { withAxiom } from 'next-axiom';
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Your existing Next.js configuration here
+  reactStrictMode: true,
+  // ... other configs
 };
 
-export default nextConfig;
+export default withAxiom(nextConfig);

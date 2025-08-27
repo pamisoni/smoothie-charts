@@ -1,0 +1,25 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+
+# Database files
+*.sqlite3
+*.db
+
+# Virtual environment
+/venv/
+/env/
+
+# Django specific
+/media/
+/static_root/
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Logs
+*.log
